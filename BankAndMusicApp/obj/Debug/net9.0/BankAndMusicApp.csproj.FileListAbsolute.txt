@@ -1,0 +1,14 @@
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\bin\Debug\net9.0\BankAndMusicApp.exe
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\bin\Debug\net9.0\BankAndMusicApp.deps.json
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\bin\Debug\net9.0\BankAndMusicApp.runtimeconfig.json
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\bin\Debug\net9.0\BankAndMusicApp.dll
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\bin\Debug\net9.0\BankAndMusicApp.pdb
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\BankAndMusicApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\BankAndMusicApp.AssemblyInfoInputs.cache
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\BankAndMusicApp.AssemblyInfo.cs
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\BankAndMusicApp.csproj.CoreCompileInputs.cache
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\BankAndMusicApp.dll
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\refint\BankAndMusicApp.dll
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\BankAndMusicApp.pdb
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\BankAndMusicApp.genruntimeconfig.cache
+C:\Users\quach\RiderProjects\BankAndMusicApp\BankAndMusicApp\obj\Debug\net9.0\ref\BankAndMusicApp.dll
